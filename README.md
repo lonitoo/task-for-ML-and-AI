@@ -1,5 +1,3 @@
-# task-for-ML-and-AI
-
 
 # Text Classification Project – 20 Newsgroups Dataset
 
